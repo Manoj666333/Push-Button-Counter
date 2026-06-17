@@ -20,3 +20,8 @@ A push button is connected to a digital input pin of the Arduino. Whenever the b
 This project demonstrates the basic concepts of digital input interfacing, event detection, and embedded programming using Arduino. It also helps in understanding how microcontrollers interact with external devices and process user inputs.
 
 The system is simple, reliable, and suitable for learning fundamental embedded systems concepts such as input handling, counter implementation, and serial communication. The project was designed and tested successfully using Arduino simulation tools.
+
+## OUTPUT
+<img width="1915" height="1067" alt="Image" src="https://github.com/user-attachments/assets/5cdcb9fb-7ff9-489f-a83c-6a604ce6caaf" />
+
+
